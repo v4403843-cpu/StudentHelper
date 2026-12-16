@@ -22,6 +22,5 @@ function runNumToText() {
     } else {
         text = tens[Math.floor(n / 10)] + (n % 10 !== 0 ? ' ' + units[n % 10] : '');
     }
-
     res.textContent = `Прописью: ${text}`;
 }
