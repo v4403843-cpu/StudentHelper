@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=«UTF-8»>
+    <title>Отчет лидера команды — StudentHelper</title>
+    <link rel=«stylesheet» href=«style.css»>
+    <style>
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; background: white; }
+        th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; }
+        th { background: #e2e8f0; }
+        .doc-block { background: white; padding: 25px; border-radius: 14px; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Отчет по командному проекту: StudentHelper</h1>
+        <p>Документация лидера команды по лабораторной работе № 8 (ВРПО)</p>
+        <a href=«index.html» class=«btn-report»>⬅ Вернуться к модулям проекта</a>
+    </header>
+
+    <main class=«container»>
+        <div class=«doc-block»>
+            <h2>1. Паспорт проекта</h2>
+            <p><strong>Название проекта:</strong> StudentHelper (Веб-органайзер студента)</p>
+            <p><strong>Цель проекта:</strong> Разработка модульного веб-приложения на HTML/CSS/JS с использованием гибкой методологии Scrum/Kanban и системы контроля версий GitHub.</p>
+            <p><strong>Дата начала и завершения работ:</strong> 13.12.2026 — 16.12.2026 (Спринт: Release 1)</p>
+            <p><strong>Владелец продукта (Product Owner):</strong> Преподаватель дисциплины ВРПО</p>
+        </div>
+
+        <div class=«doc-block»>
+            <h2>2. Состав Scrum-команды и оценка вклада</h2>
+            <table>
+                <tr>
+                    <th>№</th>
+                    <th>ФИО участника</th>
+                    <th>Роль</th>
+                    <th>Разработанный модуль</th>
+                    <th>Оценка вклада (из 10)</th>
+                </tr>
+                <tr><td>1</td><td>Твоя Фамилия Имя</td><td>Scrum Master / Лидер</td><td>Архитектура, UI (HTML/CSS), Отчет, Модуль 1 (Калькулятор)</td><td>10</td></tr>
+                <tr><td>2</td><td>Участник 2 (вписать ФИО)</td><td>Разработчик</td><td>Модуль 2: Перевод систем счисления (2 ↔ 10)</td><td>10</td></tr>
+                <tr><td>3</td><td>Участник 3 (вписать ФИО)</td><td>Разработчик</td><td>Модуль 3: Калькулятор для работы со строками</td><td>10</td></tr>
+                <tr><td>4</td><td>Участник 4 (вписать ФИО)</td><td>Разработчик</td><td>Модуль 4: Календарь и расчет дней до Нового года</td><td>10</td></tr>
+                <tr><td>5</td><td>Участник 5 (вписать ФИО)</td><td>Разработчик</td><td>Модуль 5: Текстовое название введенного числа</td><td>10</td></tr>
+                <tr><td>6</td><td>Участник 6 (вписать ФИО)</td><td>Разработчик</td><td>Модуль 6: Шифрование и дешифрование (Шифр Цезаря)</td><td>10</td></tr>
+            </table>
+        </div>
+
+        <div class=«doc-block»>
+            <h2>3. Журнал тестирования (Тест-кейсы)</h2>
+            <table>
+                <tr><th>Модуль</th><th>Входные данные</th><th>Ожидаемый результат</th><th>Статус</th></tr>
+                <tr><td>Калькулятор</td><td>15, операция /, 0</td><td>Сообщение «Ошибка: деление на ноль!»</td><td>Пройден</td></tr>
+                <tr><td>Системы счисления</td><td>1011 (из 2 в 10)</td><td>Десятичное число: 11</td><td>Пройден</td></tr>
+                <tr><td>Анализ строк</td><td>«Привет» и «Привет»</td><td>Строки совпадают, гласных: 2</td><td>Пройден</td></tr>
+                <tr><td>Календарь</td><td>31.12.2026</td><td>Четверг, 365-й день, до Нового года: 0 дн.</td><td>Пройден</td></tr>
+                <tr><td>Число прописью</td><td>42</td><td>«сорок два»</td><td>Пройден</td></tr>
+                <tr><td>Шифр Цезаря</td><td>«HI», ключ 2, шифрование</td><td>«JK»</td><td>Пройден</td></tr>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
